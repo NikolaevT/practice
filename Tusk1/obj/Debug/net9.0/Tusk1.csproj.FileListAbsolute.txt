@@ -1,0 +1,14 @@
+/Users/timurnikolaev/RiderProjects/Tusk1/Tusk1/obj/Debug/net9.0/Tusk1.GeneratedMSBuildEditorConfig.editorconfig
+/Users/timurnikolaev/RiderProjects/Tusk1/Tusk1/obj/Debug/net9.0/Tusk1.AssemblyInfoInputs.cache
+/Users/timurnikolaev/RiderProjects/Tusk1/Tusk1/obj/Debug/net9.0/Tusk1.AssemblyInfo.cs
+/Users/timurnikolaev/RiderProjects/Tusk1/Tusk1/obj/Debug/net9.0/Tusk1.csproj.CoreCompileInputs.cache
+/Users/timurnikolaev/RiderProjects/Tusk1/Tusk1/bin/Debug/net9.0/Tusk1
+/Users/timurnikolaev/RiderProjects/Tusk1/Tusk1/bin/Debug/net9.0/Tusk1.deps.json
+/Users/timurnikolaev/RiderProjects/Tusk1/Tusk1/bin/Debug/net9.0/Tusk1.runtimeconfig.json
+/Users/timurnikolaev/RiderProjects/Tusk1/Tusk1/bin/Debug/net9.0/Tusk1.dll
+/Users/timurnikolaev/RiderProjects/Tusk1/Tusk1/bin/Debug/net9.0/Tusk1.pdb
+/Users/timurnikolaev/RiderProjects/Tusk1/Tusk1/obj/Debug/net9.0/Tusk1.dll
+/Users/timurnikolaev/RiderProjects/Tusk1/Tusk1/obj/Debug/net9.0/refint/Tusk1.dll
+/Users/timurnikolaev/RiderProjects/Tusk1/Tusk1/obj/Debug/net9.0/Tusk1.pdb
+/Users/timurnikolaev/RiderProjects/Tusk1/Tusk1/obj/Debug/net9.0/Tusk1.genruntimeconfig.cache
+/Users/timurnikolaev/RiderProjects/Tusk1/Tusk1/obj/Debug/net9.0/ref/Tusk1.dll
